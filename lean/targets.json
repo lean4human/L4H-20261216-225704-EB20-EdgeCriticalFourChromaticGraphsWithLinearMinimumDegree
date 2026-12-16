@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-225704-EB20-EdgeCriticalFourChromaticGraphsWithLinearMinimumDegree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c65ec1a7fe9d4eb0f7e5d0567b42658f0420a036ef3eb089fd6149cbe20b6336",
+      "source": {
+        "revision": "55610117a280da201e053901823d660af1249940",
+        "path": "README.md",
+        "sha256": "655409c409fb9d950acc293ec6c4847d6797dfcc02cc34385da44b0e7497bb7f",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Markström’s IML problem collection, printed page 11, Problem 5.1, attributed to Paul Erdős via Miklós Simonovits. Erdős Problems also cites Erdős, printed page 341, and the 1999 conference booklet, item 3.60.",
+        "prior_credit": "Paul Erdős posed the question. Miklós Simonovits restated it and reported constructions by himself and Bjarne Toft with a cube-root lower bound on the minimum degree."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real constant $c>0$ such that, for every integer threshold $N\\ge 0$, there is a finite simple graph $G$ on $n>N$ vertices with chromatic number $4$ and minimum degree $\\delta(G)\\ge cn$, and deleting any edge of $G$ leaves a graph of chromatic number exactly $3$?",
+          "title": "Erdős Problem 1032 on linear minimum degree in edge-critical four-chromatic graphs",
+          "value": "The formal statement fixes the single positive coefficient across arbitrarily large orders and specifies exactly what happens to the chromatic number when one edge is deleted."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $c>0$，使得对每个整数下界 $N\\ge 0$，都存在一个有 $n>N$ 个顶点的有限简单图 $G$，其色数为 $4$、最小度满足 $\\delta(G)\\ge cn$，并且从 $G$ 中删去任意一条边后，所得图的色数恰为 $3$？",
+          "title": "最小度线性增长的四色边临界图（Erdős 第 1032 题）",
+          "value": "形式化题面明确要求同一个正系数适用于任意大的图，并精确规定删去一条边后的色数。"
+        }
+      }
+    }
+  }
 }
